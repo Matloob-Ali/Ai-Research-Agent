@@ -1,0 +1,3 @@
+crewai==1.15.52
+ddgs==9.16.1
+streamlit==1.69.0
